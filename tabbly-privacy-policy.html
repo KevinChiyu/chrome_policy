@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tabbly 隐私权政策</title>
+    <style>
+      :root {
+        --paper: #f7f7f5;
+        --paper-edge: #efefea;
+        --ink: #1a1a1a;
+        --ink-soft: #4a4a4a;
+        --ink-faint: #7a7a7a;
+        --rule: #d8d8d2;
+        --rule-soft: #e8e8e2;
+        --accent: #6f9bb8;
+        --accent-soft: #d9e6f0;
+        --accent-faint: #eef4f8;
+        --warn: #b88a4a;
+        --warn-soft: #f5ecdc;
+        --code-bg: #ececea;
+      }
+
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      html { font-size: 16px; }
+      body {
+        font-family:
+          ui-serif, "Charter", "Iowan Old Style", "Source Serif Pro", Georgia,
+          "Songti SC", "Source Han Serif SC", "Noto Serif CJK SC", serif;
+        background: var(--paper);
+        color: var(--ink);
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+        padding: 64px 24px 96px;
+      }
+
+      .doc { max-width: 840px; margin: 0 auto; }
+      .doc-header {
+        border-bottom: 1px solid var(--rule);
+        padding-bottom: 28px;
+        margin-bottom: 48px;
+      }
+      .doc-eyebrow,
+      .doc-meta,
+      .tldr-label,
+      h2 .num,
+      th,
+      code,
+      .callout-label,
+      footer h4 {
+        font-family:
+          ui-monospace, Menlo,
+          "PingFang SC", "Hiragino Sans GB", monospace;
+      }
+      .doc-eyebrow {
+        font-size: 11px;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--ink-faint);
+        margin-bottom: 14px;
+      }
+      .mascot {
+        display: inline-block;
+        width: 8px;
+        height: 8px;
+        background: var(--accent);
+        margin-right: 8px;
+        vertical-align: middle;
+      }
+      .doc-title {
+        font-size: 34px;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+        line-height: 1.2;
+      }
+      .doc-subtitle {
+        font-size: 16px;
+        color: var(--ink-soft);
+        margin-top: 10px;
+        font-style: italic;
+      }
+      .doc-meta {
+        font-size: 11px;
+        color: var(--ink-faint);
+        margin-top: 18px;
+        display: flex;
+        gap: 24px;
+        flex-wrap: wrap;
+      }
+      .tldr {
+        background: var(--accent-faint);
+        border-left: 2px solid var(--accent);
+        padding: 20px 24px;
+        margin-bottom: 56px;
+        font-size: 15px;
+      }
+      .tldr-label {
+        font-size: 11px;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--accent);
+        margin-bottom: 8px;
+        font-weight: 600;
+      }
+      section { margin-bottom: 56px; }
+      h2 {
+        font-size: 22px;
+        font-weight: 600;
+        letter-spacing: -0.005em;
+        margin-bottom: 18px;
+        padding-bottom: 10px;
+        border-bottom: 1px solid var(--rule);
+      }
+      h2 .num {
+        font-size: 12px;
+        color: var(--ink-faint);
+        font-weight: 500;
+        margin-right: 14px;
+        letter-spacing: 0.05em;
+      }
+      h3 {
+        font-size: 16px;
+        font-weight: 600;
+        margin: 28px 0 10px;
+      }
+      p { margin-bottom: 14px; }
+      ul, ol { margin: 8px 0 16px 22px; }
+      li { margin-bottom: 6px; }
+      a {
+        color: var(--accent);
+        text-decoration: none;
+        border-bottom: 1px solid var(--accent-soft);
+      }
+      code {
+        font-size: 13px;
+        background: var(--code-bg);
+        padding: 1px 5px;
+        border-radius: 2px;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 14px 0 18px;
+        font-size: 14px;
+      }
+      th, td {
+        text-align: left;
+        padding: 10px 12px;
+        border-bottom: 1px solid var(--rule-soft);
+        vertical-align: top;
+      }
+      th {
+        font-size: 12px;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--ink-faint);
+        border-bottom: 1px solid var(--rule);
+      }
+      .callout {
+        border: 1px solid var(--rule);
+        background: #fff;
+        padding: 16px 18px;
+        margin: 16px 0 20px;
+      }
+      .callout.warn {
+        border-color: #e6d4a8;
+        background: var(--warn-soft);
+      }
+      .callout-label {
+        font-size: 10.5px;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--ink-faint);
+        margin-bottom: 8px;
+        font-weight: 600;
+      }
+      footer {
+        margin-top: 80px;
+        padding-top: 24px;
+        border-top: 1px solid var(--rule);
+        font-size: 12px;
+        color: var(--ink-faint);
+      }
+      footer h4 {
+        font-size: 11px;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        margin-bottom: 10px;
+        color: var(--ink-soft);
+      }
+      footer ul { list-style: none; margin-left: 0; }
+
+      @media (max-width: 720px) {
+        body { padding: 32px 16px 64px; }
+        .doc-title { font-size: 26px; }
+        .doc-meta { gap: 12px; }
+      }
+    </style>
+  </head>
+  <body>
+    <article class="doc">
+      <header class="doc-header">
+        <div class="doc-eyebrow"><span class="mascot"></span>Tabbly · Privacy Policy</div>
+        <h1 class="doc-title">Tabbly 隐私权政策</h1>
+        <p class="doc-subtitle">适用于当前版本的 Chrome 扩展隐私处理说明</p>
+        <div class="doc-meta">
+          <span>STATUS · ACTIVE</span>
+          <span>DATE · 2026-05-13</span>
+          <span>AUTHOR · Tabbly</span>
+        </div>
+      </header>
+
+      <div class="tldr">
+        <div class="tldr-label">TL;DR</div>
+        Tabbly 是一个本地运行的 Chrome 标签页分组扩展。它会读取当前浏览器标签页的基础元数据以执行自动分组，并在浏览器本地保存用户配置。当前版本不提供账号系统、不连接外部服务器、不向第三方共享标签页数据，也不采集网页正文、表单内容或身份凭据。
+      </div>
+
+      <section>
+        <h2><span class="num">01</span>适用范围</h2>
+        <p>本隐私权政策适用于 Tabbly Chrome 扩展当前版本及其内置的配置、自动分组与帮助页面功能。</p>
+        <p>如果未来版本新增云同步、账号系统、远程服务或分析服务，本政策应同步更新后再对外发布。</p>
+      </section>
+
+      <section>
+        <h2><span class="num">02</span>我们处理哪些信息</h2>
+        <p>为了实现标签自动分组，扩展会在浏览器本地处理以下类型的信息：</p>
+        <ul>
+          <li><strong>标签页基础元数据。</strong> 包括标签页 URL、标题、窗口 ID、标签索引、是否固定、当前分组状态等。</li>
+          <li><strong>用户配置数据。</strong> 包括 JSON 分组规则、自动分组开关、分组默认折叠开关、颜色设置和其他本地偏好。</li>
+          <li><strong>最近一次执行结果。</strong> 包括本次分组数量、命中规则数量、跳过数量等，仅用于本地界面展示。</li>
+        </ul>
+        <div class="callout warn">
+          <div class="callout-label">No Collection</div>
+          当前版本不会读取网页正文内容，不会提取表单输入、密码、Cookie、令牌、聊天内容或支付信息。
+        </div>
+      </section>
+
+      <section>
+        <h2><span class="num">03</span>这些信息如何使用</h2>
+        <p>处理上述信息的唯一目的，是让扩展完成以下本地功能：</p>
+        <ol>
+          <li><strong>执行自动分组。</strong> 根据用户自定义 JSON 规则或完整 Host 对标签页进行分组。</li>
+          <li><strong>维护分组展示。</strong> 设置组名、颜色和默认折叠状态。</li>
+          <li><strong>保存配置。</strong> 在浏览器本地存储用户的规则和偏好设置。</li>
+          <li><strong>展示状态。</strong> 在弹窗或设置页中显示自动分组状态、最近一次执行结果和帮助信息。</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2><span class="num">04</span>数据存储方式</h2>
+        <p>Tabbly 当前版本仅使用浏览器提供的本地存储能力，不自建服务器，也不把数据上传到远程服务。</p>
+        <ul>
+          <li><strong><code>chrome.storage.sync</code>。</strong> 用于保存用户配置，例如 JSON 规则、自动分组和界面开关设置。</li>
+          <li><strong><code>chrome.storage.local</code>。</strong> 用于保存最近一次分组执行结果等本地展示数据。</li>
+        </ul>
+        <p>这些数据的生命周期由用户在浏览器中的扩展安装状态、本地浏览器环境以及浏览器自身的存储机制决定。</p>
+      </section>
+
+      <section>
+        <h2><span class="num">05</span>权限说明</h2>
+        <p>当前版本在扩展清单中申请以下权限：</p>
+        <table>
+          <thead>
+            <tr>
+              <th>权限</th>
+              <th>用途</th>
+              <th>是否必要</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>tabs</code></td>
+              <td>读取标签页元数据，并在标签变化时触发自动分组</td>
+              <td>是</td>
+            </tr>
+            <tr>
+              <td><code>tabGroups</code></td>
+              <td>创建和更新标签组，设置组名、颜色和折叠状态</td>
+              <td>是</td>
+            </tr>
+            <tr>
+              <td><code>storage</code></td>
+              <td>保存用户配置和本地执行结果</td>
+              <td>是</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>当前版本不再申请主机权限，不会基于主机权限访问所有网站资源。</p>
+      </section>
+
+      <section>
+        <h2><span class="num">06</span>共享、传输与第三方服务</h2>
+        <p>当前版本不会将用户数据出售、出租、共享或传输给第三方。</p>
+        <ul>
+          <li><strong>不接入外部服务器。</strong> 扩展不向自建服务端发送标签页信息或配置数据。</li>
+          <li><strong>不接入统计 SDK。</strong> 当前版本不包含分析、广告、埋点或行为追踪服务。</li>
+          <li><strong>不使用第三方云存储。</strong> 配置和结果仅保存在浏览器存储中。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="num">07</span>用户控制与删除方式</h2>
+        <p>用户可以通过以下方式控制或删除相关数据：</p>
+        <ul>
+          <li><strong>修改配置。</strong> 在扩展设置页中直接编辑或清空 JSON 规则与开关设置。</li>
+          <li><strong>关闭功能。</strong> 可关闭自动分组、默认折叠等本地功能。</li>
+          <li><strong>卸载扩展。</strong> 卸载后，扩展相关本地数据将不再被继续使用。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="num">08</span>未成年人说明</h2>
+        <p>当前版本面向一般浏览器效率工具使用场景设计，不针对儿童或未成年人提供特定服务，也不会主动识别用户年龄。</p>
+      </section>
+
+      <section>
+        <h2><span class="num">09</span>政策更新</h2>
+        <p>如果扩展功能、权限、数据处理方式或数据流向发生变化，应在发布新版本前同步更新本隐私权政策。</p>
+        <div class="callout">
+          <div class="callout-label">PLACEHOLDER</div>
+          当前文档未包含开发者主体、联系邮箱、网站或联系地址。如需正式对外发布，建议在提交商店前补充这些信息。
+        </div>
+      </section>
+
+      <footer>
+        <h4>References</h4>
+        <ul>
+          <li>Extension manifest · <code>manifest.config.ts</code></li>
+          <li>Local storage logic · <code>src/shared/services/storage.ts</code></li>
+          <li>Background automation logic · <code>src/background/index.ts</code></li>
+        </ul>
+      </footer>
+    </article>
+  </body>
+</html>
